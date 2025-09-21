@@ -1,0 +1,13 @@
+# Minimal starter list—add/edit as needed.
+# Many AU outlets expose RSS feeds. This file is intentionally simple.
+feeds:
+  - name: ABC News (AU) Top
+    url: https://www.abc.net.au/news/feed/51120/rss.xml
+  - name: The Guardian AU
+    url: https://www.theguardian.com/australia-news/rss
+  - name: SBS Australia
+    url: https://www.sbs.com.au/news/topic/rss
+  - name: Sydney Morning Herald
+    url: https://www.smh.com.au/rss/feed.xml
+  - name: The Age
+    url: https://www.theage.com.au/rss/feed.xml
